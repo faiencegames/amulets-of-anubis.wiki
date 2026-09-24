@@ -1,0 +1,40 @@
+<img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/docs-screenshot-tomb-640.png" width="640" alt="A tomb by torchlight">
+
+Amulets of Anubis is a match-3 game about a journey down the Nile. You sail
+from Memphis to Alexandria and stop at twelve places along the way. At each
+one you swap amulets into rows of three until the grey stone floor has turned
+to gold. Every stop has its own amulets, scenery, floor plans and music, and a
+short note on its history that I have tried hard to get right.
+
+The whole game is a single HTML file. There is nothing to install and no
+account to make, and it never goes online: no ads, no tracking, and no update
+that changes it behind your back. Open the file in a browser and it works, and
+it should still work in twenty years. It can also be installed as a web app,
+and there are Android and desktop versions.
+
+I also wanted it to be easy to change. Almost everything you see, from the
+stops and their history notes to the prices in the shop and every picture,
+lives in small text files that explain themselves. You can make your own
+version without writing any code.
+
+**[Download the game](https://github.com/faiencegames/amulets-of-anubis/releases/latest)**: it is one file,
+`amulets-of-anubis.html`. Open it in a browser and play.
+
+## Playing
+
+- [The journey](The-journey)
+- [Amulets](Amulets)
+- [Boons](Boons)
+- [Badges](Badges)
+- [Curses and omens](Curses-and-omens)
+- [Relics](Relics)
+- [River events](River-events)
+
+## Making your own version
+
+- [Beginner's guide](Beginner's-guide)
+- [Content reference](Content-reference)
+- [Pictures](Pictures)
+- [Developer guide](Developer-guide)
+- [Build guide](Build-guide)
+- [Screenshots](Screenshots)
