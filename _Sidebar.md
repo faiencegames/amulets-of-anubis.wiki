@@ -11,10 +11,10 @@
 
 **Making your own**
 
-- [Beginner's guide](Beginner's-guide)
+- [Manual, part 1: Making things](Manual-part-1-Making-things)
 - [Content reference](Content-reference)
 - [Pictures](Pictures)
-- [Developer guide](Developer-guide)
+- [Manual, part 2: The engine](Manual-part-2-The-engine)
 - [Build guide](Build-guide)
 - [Screenshots](Screenshots)
 
