@@ -29,12 +29,12 @@ and then open that file in a browser to try it.
    Try-out mode keeps its own save, so your real game is never touched. After
    each change, just refresh the browser.
 
-![Making a new stop with scripts/new.py](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.0/docs/images/guide-new-py.png)
+![Making a new stop with scripts/new.py](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.1/docs/images/guide-new-py.png)
 
 *`scripts/new.py` asks what you want to make and writes a working file in the
 right place.*
 
-![Try-out mode: the new stop, everything unlocked, and the red "Try-out mode" badge in the corner](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.0/docs/images/guide-try-out-mode.jpg)
+![Try-out mode: the new stop, everything unlocked, and the red "Try-out mode" badge in the corner](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.1/docs/images/guide-try-out-mode.jpg)
 
 *`dist/try-it.html` opens the game straight at the stop you just changed,
 with every stop, look and boon available. The red badge in the corner shows
@@ -131,7 +131,7 @@ first stop. Every scarab is now your picture: a `.png` or `.jpg` wins over
 the `.svg` of the same name (the build mentions it). Delete `scarab.png` and
 build again to get the original back.
 
-<img src="https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.0/docs/images/guide-own-scarab.jpg" width="300" alt="The first stop with the example scarab picture in place of every scarab">
+<img src="https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.1/docs/images/guide-own-scarab.jpg" width="300" alt="The first stop with the example scarab picture in place of every scarab">
 
 *Memphis with `docs/examples/scarab.png` dropped into `images/amulets/`: every
 scarab is now the picture.*
@@ -231,9 +231,9 @@ things are special:
 
 If you misspell a key, the build says which one and suggests the right spelling.
 
-![Changing the title screen's heading in content/text.json](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.0/docs/images/guide-text-json.png)
+![Changing the title screen's heading in content/text.json](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.1/docs/images/guide-text-json.png)
 
-![The title screen after the change](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.0/docs/images/guide-changed-title.jpg)
+![The title screen after the change](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.1/docs/images/guide-changed-title.jpg)
 
 *Change one line in `content/text.json`, build, and the title screen says it.*
 (Names and texts of stops, relics, trials, river events, shop items and looks
@@ -403,7 +403,7 @@ Write `{n}` in the words where the number goes: `"{n} fewer moves"`.
 it names the file, the line number, the offending text, and what to do. Fix
 that one thing, build again, and repeat.
 
-![A build message: "moves" should be a whole number](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.0/docs/images/guide-build-error.png)
+![A build message: "moves" should be a whole number](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.1/docs/images/guide-build-error.png)
 
 *Here a stop's `"moves"` was written as `"lots"`. Nothing is built until it is
 fixed, and the game you had before still works.*
