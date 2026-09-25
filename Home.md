@@ -1,10 +1,14 @@
 <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/docs-screenshot-tomb-640.png" width="640" alt="A tomb by torchlight">
 
-Amulets of Anubis is a match-3 game about a journey down the Nile. You sail
-from Memphis to Alexandria and stop at twelve places along the way. At each
-one you swap amulets into rows of three until the grey stone floor has turned
-to gold. Every stop has its own amulets, scenery, floor plans and music, and a
-short note on its history that I have tried hard to get right.
+Amulets of Anubis is a match-3 roguelite on the Nile. Each journey runs from
+Memphis to Alexandria through twelve stops, and at each one you swap amulets
+into rows of three until the grey stone floor has turned to gold. No two
+journeys go the same way. The priests set different trials, a failed one
+brings a curse, boons come and go, and the river throws up puzzles and choices
+between the stops. What you earn is kept for the next journey, in the
+Treasury's upgrades, the relics in the museum and the looks you unlock. Every
+stop has its own amulets, scenery, floor plans and music, and a short note on
+its history that I have tried hard to get right.
 
 The whole game is a single HTML file. There is nothing to install and no
 account to make, and it never goes online: no ads, no tracking, and no update

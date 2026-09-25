@@ -10,6 +10,7 @@ on Relaxed failing a trial costs nothing.
 | **Curse of the short road** | (none) | 3 fewer moves | 5 fewer moves | 7 fewer moves |
 | **Weight of stone** | (none) | 4 bare stones turn thick | 7 bare stones turn thick | 10 bare stones turn thick |
 | **Dimmed amulets** | (none) | Badged amulets fall half as often | No badged amulets fall | No badged amulets fall |
+| **Drifting sand** | (none) | 4 amulets start buried in sand | 6 amulets start buried in sand | 9 amulets start buried in sand |
 
 ## Omens
 

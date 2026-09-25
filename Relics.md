@@ -8,7 +8,7 @@ you find them.
 | <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-cascade-36.png" width="36" alt="Falling waters"><br>**Falling waters** | Set off a cascade of 5 |  |
 | <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-trials-36.png" width="36" alt="Priest’s seal"><br>**Priest’s seal** | Finish 5 trials |  |
 | <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-stars-36.png" width="36" alt="Mason’s plumb"><br>**Mason’s plumb** | Three stars at 10 stops |  |
-| <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-suns-36.png" width="36" alt="Disk of Ra"><br>**Disk of Ra** | Forge 10 winged suns |  |
+| <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-suns-36.png" width="36" alt="Disk of Ra"><br>**Disk of Ra** | Forge 8 winged suns |  |
 | <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-spare-36.png" width="36" alt="Swift sandals"><br>**Swift sandals** | Win a stop with 20 moves to spare |  |
 | <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-pharaoh-36.png" width="36" alt="Crook and flail"><br>**Crook and flail** | Win a stop on Pharaoh |  |
 | <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-journey-36.png" width="36" alt="Golden barque"><br>**Golden barque** | Gild Alexandria |  |
@@ -44,3 +44,9 @@ you find them.
 | <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-shrine-36.png" width="36" alt="The golden shrine"><br>**The golden shrine** | Find 30 relics | 800 gold |
 | <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-lamp-36.png" width="36" alt="The workmen’s lamp"><br>**The workmen’s lamp** | Explore 1 tomb, temple or oasis | 10 lapis |
 | <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-tombplan-36.png" width="36" alt="The tomb plan"><br>**The tomb plan** | Explore 6 tombs, temples or oases | 400 gold |
+| <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-calendar-36.png" width="36" alt="The calendar of lucky days"><br>**The calendar of lucky days** | Brave 15 omens across the stops (the most at each counts) | 30 lapis |
+| <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-was-36.png" width="36" alt="The was sceptre"><br>**The was sceptre** | Set off a cascade of 15 in a winning stop | 300 gold |
+| <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-necropolis-36.png" width="36" alt="The necropolis seal"><br>**The necropolis seal** | Explore 9 tombs, temples or oases | 40 lapis |
+| <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-honour-36.png" width="36" alt="The gold of honour"><br>**The gold of honour** | Win 25 stops on Hard or Pharaoh | 500 gold |
+| <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-punt-36.png" width="36" alt="The incense of Punt"><br>**The incense of Punt** | Earn 40,000 gold in all | 50 lapis |
+| <img src="https://raw.githubusercontent.com/wiki/faiencegames/amulets-of-anubis/images/icons-relics-sounding-36.png" width="36" alt="The sounding pole"><br>**The sounding pole** | Complete 40 river events | 300 gold |
