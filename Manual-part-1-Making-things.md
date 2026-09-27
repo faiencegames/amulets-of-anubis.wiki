@@ -98,7 +98,7 @@ every line explaining what it does and copies any pictures it needs for
 you to draw over. The new thing works right away, so you can build and
 see it in the game before you've changed anything at all!
 
-![Making a new stop with scripts/new.py](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/guide-new-py.png)
+![Making a new stop with scripts/new.py](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/guide-new-py.png)
 
 *`scripts/new.py` asks what you'd like to make and writes a file that
 works straight away.*
@@ -133,7 +133,7 @@ place that you last edited! It also comes with lots of money and every
 boon in your inventory, so you can test things more easily. After each
 change, simply refresh the page.
 
-![Try-out mode: the new stop, everything unlocked and the red badge in the corner](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/guide-try-out-mode.jpg)
+![Try-out mode: the new stop, everything unlocked and the red badge in the corner](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/guide-try-out-mode.jpg)
 
 *Try-out mode opens at the stop you just made. The red badge in the
 corner reminds you that this isn't your real save.*
@@ -203,7 +203,7 @@ its pieces, since the files and this manual both use them all the time.
 | **Gold**, **lapis** | The two kinds of money. Gold buys one-time help at Anubis's stall; lapis buys lasting upgrades in the Treasury. |
 | **Look** | Something that only changes how the game looks: amulet sets, floors, frames and sparkles. Players unlock looks by playing. |
 
-![A stop in play: the note beside the board, the difficulty and boons, the relics, the board and the gilding tube on the right](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/screenshot-giza.jpg)
+![A stop in play: the note beside the board, the difficulty and boons, the relics, the board and the gilding tube on the right](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/screenshot-giza.jpg)
 
 *Giza in play. Beside the board, you can see the stop's history note, the
 difficulty and the boons held and the relics found. On the board, some
@@ -228,7 +228,7 @@ is used instead of the `.svg` of the same name and the build lets you
 know that it did so. Delete the `.png` and build again to get the
 original back.
 
-<img src="https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/guide-own-scarab.jpg" width="300" alt="The first stop, with the example picture in place of every scarab">
+<img src="https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/guide-own-scarab.jpg" width="300" alt="The first stop, with the example picture in place of every scarab">
 
 ### Where each picture goes
 
@@ -533,7 +533,7 @@ across or down. In the ring above, every stone has that. If one of them
 didn't, the build would stop and tell you so, for example: "the square at
 row 3, column 1 can never be matched".
 
-![A gilded stop's card: its seals, omens and doorway as tiles, with one omen braved](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/screenshot-omens.jpg)
+![A gilded stop's card: its seals, omens and doorway as tiles, with one omen braved](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/screenshot-omens.jpg)
 
 *A stop's card on the map, once the stop has been gilded. Its three seals
 come from the stop's file; the omens and the doorway come from files of
@@ -557,7 +557,7 @@ River events happen between two stops. There are two kinds of them:
   each with a cost or a gift. It's a good idea to always include one that
   simply lets the player sail on.
 
-![The old ferryman, a river event puzzle](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/screenshot-river-event.jpg)
+![The old ferryman, a river event puzzle](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/screenshot-river-event.jpg)
 
 ### A new tomb, temple or oasis
 
@@ -606,7 +606,7 @@ The content reference lists every setting a cover has. Tessera's example
 game, the engine this game is built on, shows all of them in action:
 amber, a net and ivy.
 
-![The doorway to the Grand Gallery at Giza: its note, the task and "Enter by torchlight"](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/screenshot-chamber.jpg)
+![The doorway to the Grand Gallery at Giza: its note, the task and "Enter by torchlight"](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/screenshot-chamber.jpg)
 
 *A tomb's doorway. The picture, the note and the task all come from the
 chamber's file.*
@@ -671,7 +671,7 @@ shows you how to add one.
 Every boon, badge, curse and omen appears in How to play all by itself,
 with its picture and its words:
 
-![How to play: its chapters down the margin and a chapter open](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/screenshot-how-to-play.jpg)
+![How to play: its chapters down the margin and a chapter open](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/screenshot-how-to-play.jpg)
 
 ### Something for the shops
 
@@ -680,7 +680,7 @@ with its picture and its words:
 - **The Treasury** (`new.py upgrade`) sells lasting upgrades, with one
   price per level and an `effect` such as `extra_moves` or `win_gold`.
 
-![Anubis's stall, with each item's price](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/screenshot-stall.jpg)
+![Anubis's stall, with each item's price](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/screenshot-stall.jpg)
 
 ### New looks
 
@@ -717,7 +717,7 @@ to do to unlock it, such as `{"stars": 20}` (earn twenty stars).
   Check it against every stop's amulets: a blue floor hides a blue scarab!
 - **A frame** or **a sparkle** is just a few colours.
 
-![Customise: the amulet sets, some earned and some still locked, with how far along they are](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/screenshot-customise.jpg)
+![Customise: the amulet sets, some earned and some still locked, with how far along they are](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/screenshot-customise.jpg)
 
 *Customise shows every look. A locked one says what opens it and how far
 along the player is.*
@@ -1097,7 +1097,7 @@ extra_moves: {
 
 Every effect is built like this: first comes the rule, then the show.
 
-![The Hammer of Set waiting for its square: "Choose a square", the board glowing gold](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/screenshot-boon-aimed.jpg)
+![The Hammer of Set waiting for its square: "Choose a square", the board glowing gold](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/screenshot-boon-aimed.jpg)
 
 *A boon with `target: true`, waiting for the player to choose a square.*
 
@@ -1280,7 +1280,7 @@ situations you're most likely to run into and what to do about them.
 2. Fix that one thing.
 3. Build again.
 
-![A build message: a comma is probably missing at the end of the line before this one](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/docs/images/guide-build-error.png)
+![A build message: a comma is probably missing at the end of the line before this one](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/docs/images/guide-build-error.png)
 
 *Here, the comma at the end of a stop's `"moves"` line was missing.
 Nothing is built until it's fixed and the game you had before keeps on

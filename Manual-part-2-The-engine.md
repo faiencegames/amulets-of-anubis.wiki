@@ -392,7 +392,7 @@ page carries `body.booting`, which hides everything but the overlays until
 the title is up, so the board never flashes first. `closeOverlays()` takes
 `at-title` away.
 
-![The example's title screen](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/engine/docs/images/example-title.jpg)
+![The example's title screen](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/engine/docs/images/example-title.jpg)
 
 ### The Menu
 
@@ -416,7 +416,7 @@ has the next and previous at its foot. A chapter waits for its stage on a
 first journey (`CODEX_STAGE`). A game's own website can read
 `CODEX_GROUPS` from this file to lay out its How to play the same way.
 
-![How to play on a wide screen: the index of chapters in the margin, a chapter open beside it](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/engine/docs/images/example-help.jpg)
+![How to play on a wide screen: the index of chapters in the margin, a chapter open beside it](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/engine/docs/images/example-help.jpg)
 
 ### The stop card
 
@@ -443,12 +443,12 @@ scroll bars:
 - **The relics** are one row, found ones first, with a Museum button; the
   row opens the Museum too.
 
-![The column beside the board in the example game, with the note, the tablet and the relics](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/engine/docs/images/example-board.jpg)
+![The column beside the board in the example game, with the note, the tablet and the relics](https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/engine/docs/images/example-board.jpg)
 
 On a phone the column becomes a strip under the board and the note opens
 from it:
 
-<img src="https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.5/engine/docs/images/example-phone.jpg" width="240" alt="The example on a phone: the board edge to edge and the strip beneath it">
+<img src="https://raw.githubusercontent.com/faiencegames/amulets-of-anubis/v0.9.6/engine/docs/images/example-phone.jpg" width="240" alt="The example on a phone: the board edge to edge and the strip beneath it">
 
 ### Words on screen
 
